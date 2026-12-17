@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --font-serif: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-inter), var(--font-noto-sans-sc), system-ui, sans-serif;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+body {
+  background-color: #09090f;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(129, 140, 248, 0.12) 0%, transparent 42%),
+    radial-gradient(circle at 82% 18%, rgba(212, 175, 55, 0.09) 0%, transparent 38%),
+    radial-gradient(circle at 50% 88%, rgba(88, 65, 160, 0.12) 0%, transparent 50%),
+    linear-gradient(180deg, #09090f 0%, #0e0c1a 50%, #12101f 100%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+[data-theme="light"] body {
+  background-color: #faf6ee;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(99, 102, 241, 0.09) 0%, transparent 44%),
+    radial-gradient(circle at 82% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 40%),
+    radial-gradient(circle at 50% 88%, rgba(180, 140, 62, 0.10) 0%, transparent 52%),
+    linear-gradient(180deg, #fcfaf5 0%, #f5efe3 52%, #ece2cf 100%);
+  color: #1e293b;
+}
+
+/* Subtle pure-CSS starfield backdrop */
+.mystic-starfield {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(243, 217, 139, 0.35), transparent),
+    radial-gradient(1px 1px at 90px 140px, rgba(255, 255, 255, 0.25), transparent),
+    radial-gradient(1.5px 1.5px at 160px 70px, rgba(129, 140, 248, 0.35), transparent),
+    radial-gradient(1px 1px at 240px 190px, rgba(255, 255, 255, 0.2), transparent),
+    radial-gradient(1.2px 1.2px at 310px 45px, rgba(243, 217, 139, 0.25), transparent);
+  background-size: 360px 240px;
+}
+
+[data-theme="light"] .mystic-starfield {
+  background-image:
+    radial-gradient(1.2px 1.2px at 20px 30px, rgba(154, 111, 20, 0.24), transparent),
+    radial-gradient(1px 1px at 90px 140px, rgba(99, 102, 241, 0.18), transparent),
+    radial-gradient(1.5px 1.5px at 160px 70px, rgba(79, 70, 229, 0.2), transparent),
+    radial-gradient(1px 1px at 240px 190px, rgba(154, 111, 20, 0.18), transparent),
+    radial-gradient(1.2px 1.2px at 310px 45px, rgba(180, 132, 32, 0.22), transparent);
+  background-size: 360px 240px;
+}
+
+/* Markdown reading presentation */
+.arcana-markdown h2 {
+  font-family: var(--font-serif);
+  color: #f3d98b;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-top: 1.6rem;
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+[data-theme="light"] .arcana-markdown h2 {
+  color: #8a5d10;
+  border-bottom-color: rgba(184, 134, 11, 0.28);
+}
+
+.arcana-markdown h2:first-child {
+  margin-top: 0;
+}
+
+.arcana-markdown p {
+  margin-bottom: 0.85rem;
+  color: #dbe3f0;
+  line-height: 1.75;
+}
+
+[data-theme="light"] .arcana-markdown p {
+  color: #334155;
+}
+
+.arcana-markdown ul,
+.arcana-markdown ol {
+  margin: 0.65rem 0 1rem 1.25rem;
+}
+
+.arcana-markdown ul {
+  list-style-type: disc;
+}
+
+.arcana-markdown ol {
+  list-style-type: decimal;
+}
+
+.arcana-markdown li {
+  margin-bottom: 0.45rem;
+  color: #dbe3f0;
+  line-height: 1.7;
+}
+
+[data-theme="light"] .arcana-markdown li {
+  color: #334155;
+}
+
+.arcana-markdown strong {
+  color: #f8e5a7;
+  font-weight: 600;
+}
+
+[data-theme="light"] .arcana-markdown strong {
+  color: #7a4e06;
+}
